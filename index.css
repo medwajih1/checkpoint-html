@@ -1,0 +1,22 @@
+html, body {
+     
+
+    color: white;
+
+    height: 100%;
+    margin: 0px;
+}
+ iframe {
+    display: block;
+    margin: 0 auto;
+}
+   
+   body {
+    background-image: url("asset/background1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: fixed;
+    width: 100%;
+    min-height: 100vh; 
+    background-size: 220% 220%;
+}
